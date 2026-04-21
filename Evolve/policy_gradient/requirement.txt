@@ -1,0 +1,5 @@
+numpy 
+matplotlib
+tensorflow_probability 
+tensorflow 
+keras 
